@@ -1,0 +1,13 @@
+Diseño Lógico Explicación
+
+Para los esquemas de diseño lógico se usa el modelo relacional basado en tablas. Este sigue ciertas reglas o criterios
+tales como las relaciones de uno a muchos o de muchos a uno, y la especificación de claves principales o foráneas.
+
+Las relaciones n:n (muchos a muchos) generan nuevas tablas, que incluyen las claves primarias de las entidades que
+hacen parte del esquema.
+
+Por otro lado, en las relaciones 1:n (uno a muchos) se modifican los atributos de la tabla "muchos" y se les añaden los
+atributos de la tabla con la que tienen la relación.
+
+Toda esta información es la que forma el diseño lógico, que nos garantiza una verdadera organización
+para ayudarnos a cumplir nuestras necesidades expresadas en el momento de la creación del esquema.
